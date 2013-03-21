@@ -42,6 +42,8 @@ If numeric no leading zeros are allowed.
   * ocd:location:country-us:state-nc:county-wake
 * Cary, North Carolina  (note that despite being within Wake County this is not indicated due to not being an identifying feature)
   * ocd:location:country-us:state-nc:town-cary
+* Kildare Farms Homeowners Association, Cary, North Carolina 
+  * ocd:location:country-us:state-nc:town-cary:hoa-kildarefarms
 * Washington DC, Ward 8
   * ocd:location:country-us:district-dc:ward-8 
 * Washington DC, ANC 4A
