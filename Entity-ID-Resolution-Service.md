@@ -13,3 +13,12 @@
 
 * **Entity** - A uniquely identifiable person, organization, etc. that has a number of distinguishable properties (may be name, location, party, photo, etc.) and a need to be referred to by a canonical id.  (Examples might be legislators, candidates, or organizations.)
 * **Data Producer** - An organization (formal or informal) that is capable of curating a unique set of entities (not all entities must be unique, but their data cannot be a strict subset of data already curated by another organization- there must be some value added)
+
+
+# Protocol
+
+** WIP - copy from other writeup **
+
+# Examples
+
+** WIP - copy from other writeup **
