@@ -28,6 +28,17 @@ If alphanumeric should be converted to lower case, with spaces and special chara
 
 If numeric no leading zeros are allowed.
 
+
+***
+
+# Assignment
+
+* Whenever possible, all geographic ids of a given type should be defined at a same time, for example all state geographies should be defined up front.  Similarly, all cities within North Carolina should be defined at once to avoid accidentally choosing a conflicting name.
+* Every attempt should be made not to grow the set of types unnecessarily.  A list of existing types should be published and new ids not using one of the defined types should be appropriately justified.
+
+
+***
+
 # Examples
 
 * United States
