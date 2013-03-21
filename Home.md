@@ -1,2 +1,5 @@
 * [[Mission Statement]]
-* [[ID Resolution Service]]
+
+## Subprojects
+* [[Entity ID Resolution Service]]
+* [[Shared Political Geography]]
