@@ -6,7 +6,7 @@
 
 # ID Format
 
-IDs are in the format <prefix>:country-<country_code>[:<type>-<type_id>]+
+IDs are in the format `<prefix>:country-<country_code>[:<type>-<type_id>]+`
 
 ## prefix
 
