@@ -3,7 +3,6 @@
 * Data producers should be able to reconcile IDs with one another so that data can be shared easily and so that consumers can look up an entity without compiling a set of dozens of ids.
 * There will be a finite number of trusted data producers, each of which will become responsible for a subset of the total data set.
 * It is not desirable to store all data in a single location, nor to have a forced-sync process that all providers must subscribe to.
-
 * Not all data producers are created equally- Open States may be a canonical source for State legislator information, while a hypothetical OpenIdaho might have knowledge on all levels of Idaho state and municipal government that can be trusted to merge these entities.  A technical solution that embraces this reality is desired to help distribute the problem of merging entities among these data sets.
 * Merging is hard, and in many cases will not be possible.  Name alone is not enough to merge legislators. 
 * Automated merging is error prone and should be avoided in all but the most extreme cases.
