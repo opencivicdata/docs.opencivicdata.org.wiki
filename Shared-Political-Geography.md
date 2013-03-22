@@ -20,13 +20,17 @@ One proposed prefix is ocd:location (with the understanding that other id format
 
 A type of boundary (e.g. `'country', 'state', 'town', 'city', 'cd', 'sldl', 'sldu'`)   As work progresses a list of possible types will be curated, but type is mostly open-ended.
 
+Types should be comprised entirely of lower case letters [a-z]*
+
 ## type_id
 
 A unique identifier for the entity at this level.  
 
-If alphanumeric should be converted to lower case, with spaces and special characters converted to underscores.
+Valid Characters are lower case letters, numerals 0-9, period (.), underscore (_), and tilde (~).
 
-If numeric no leading zeros are allowed.
+* Spaces should be converted to underscores or dropped.
+* Special/punctuation characters (other than .) should be converted to ~ or dropped.
+* Leading zeros should always be dropped.
 
 
 ***
