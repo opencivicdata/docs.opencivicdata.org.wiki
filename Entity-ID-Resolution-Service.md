@@ -45,3 +45,24 @@ There are two types of merges:
 * _both are pushed to the central provider, which now has two entries_
 * OpenStates.org team realizes their mistake and merges 11 and 22 into one entity, preserving both ids with name 'John Q. Smith'
 * _on the following update, John Q Smith is pushed with id set (11, 22) - the provider merges these into one entity_
+
+## Example 2 - Basic foreign-merge with propagation.
+
+* OpenStates.org creates 'Amy Stevens' with id 33
+* BIP creates 'Amy Stevens' with id 44
+* _both are pushed to the central provider, which now has two entries_
+* It is noticed by the BIP team that Open States' Amy Stevens  is definitely the same person as theirs.
+   * A merge is executed on the central service by a member of the BIP team.
+* Next time OpenStates.org pushes its data for Amy Stevens, id=33 it gets back a response saying that the id set has changed to (33, 44). 
+* Next time BIP pushes its data for Amy Stevens, id=44 it gets back a response saying that the id set has changed to (33, 44). 
+* Both services must now accept 33 or 44 as a valid identifier for Amy Stevens, it is strongly recommended that they use the first id (marked canonical) as their canonical id, redirecting all other ids to it.
+
+## Example 3 - Merge Undo
+
+* Following on the above example, a single entity exists named 'Amy Stevens' who has the id set (33, 44)
+* A new Amy Stevens is created by BIP and synced, with id 55.
+* An inexperienced user assumes that they are the same and merges the two Amy Stevens, not realizing that one is an Australian Pop Singer and the other is the Prime Minister of Belgium.
+* Upon next sync both BIP and Open States receive the id set 33,44,55.
+* _A user reports this issue, when trying to view Amy Stevens' profile on Open States and getting jumbled results_
+* The central ID service stores the original payloads for 33, 44, and 55 and so the data can be pulled and examined.  It is determined that the merge with 55 was the problem, so 55 is deleted from the id set and put back into its own. 
+* Upon next update of 33,44,55 a response is given to the providers that the id set is invalid and that they should remove 55.  (Actual implementation of an de-merge on the provider end may be complicated if they were syncing data and is implementation-specific.  If it is just an id in their system a simple deletion will do the trick.)
