@@ -8,29 +8,15 @@
 
 IDs are in the format `<prefix>:country-<country_code>[:<type>-<type_id>]+`
 
-## prefix
-
-The proposed prefix is ocd:location (with the understanding that other id formats will use ocd:person, ocd:organization, etc.) 
-
-## country_code
-
-[ISO-3166-1 alpha-2 code](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) for country
-
-## type
-
-A type of boundary (e.g. `'country', 'state', 'town', 'city', 'cd', 'sldl', 'sldu'`)   As work progresses a list of possible types will be curated, but type is mostly open-ended.
-
-Types should be comprised entirely of lower case letters [a-z]{2,}
-
-## type_id
-
-A unique identifier for the entity at this level.  
-
-Valid Characters are lower case letters, numerals 0-9, period (.), dash(-), underscore (_), and tilde (~).
-
-* Spaces should be converted to underscores or dropped.
-* Special/punctuation characters (other than period and dash) should be converted to ~ or dropped.
-* Leading zeros should always be dropped.
+* **prefix** - the proposed prefix is ocd:location (with the understanding that other id formats will use ocd:person, ocd:organization, etc.) 
+* **country_code** - [ISO-3166-1 alpha-2 code](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) for country
+* **type** - type of boundary (e.g. `'country', 'state', 'town', 'city', 'cd', 'sldl', 'sldu'`)   As work progresses a list of possible types will be curated, but type is mostly open-ended.
+  * Types should be comprised entirely of lower case letters [a-z]{2,}
+* **type_id** - A unique identifier for the entity at this level.  
+  * Valid Characters are lower case letters, numerals 0-9, period (.), dash(-), underscore (_), and tilde (~).
+  * Spaces should be converted to underscores or dropped.
+  * Special/punctuation characters (other than period and dash) should be converted to ~ or dropped.
+  * Leading zeros should always be dropped.
 
 
 ***
