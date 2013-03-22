@@ -53,4 +53,4 @@ IDs are in the format `<prefix>:country-<country_code>[:<type>-<type_id>]+`
 * Washington DC, ANC 4A, section 08  _note: this is a strict subset of the ANC for purposes of representation_
   * ocd:location:country-us:district-dc:anc-4a:section-8
 * New York City, City Council District 36 (happens to be in Brooklyn- but not significant to include in id)
-  * ocd:location:country-us:district-ny:city-nyc:councildistrict-36
+  * ocd:location:country-us:state-ny:city-nyc:councildistrict-36
