@@ -66,3 +66,13 @@ There are two types of merges:
 * _A user reports this issue, when trying to view Amy Stevens' profile on Open States and getting jumbled results_
 * The central ID service stores the original payloads for 33, 44, and 55 and so the data can be pulled and examined.  It is determined that the merge with 55 was the problem, so 55 is deleted from the id set and put back into its own. 
 * Upon next update of 33,44,55 a response is given to the providers that the id set is invalid and that they should remove 55.  (Actual implementation of an de-merge on the provider end may be complicated if they were syncing data and is implementation-specific.  If it is just an id in their system a simple deletion will do the trick.)
+
+
+***
+
+# Questions
+
+* *Why prefix a UUID at all?*
+  * We've found it is quite helpful to have an idea of what we're looking at when we get a table of IDs, and the unique string appended to the beginning will (at the cost of a few bytes) help provide context when these ids are found in the wild.
+* *Why prefix a UUID with `:us:` as well?*
+  * It is possible that multiple resolution services might exist and this gives room for a resolution service to initially be scoped to the US.  It is possible another group might be better suited to take on the burden of maintaining a `:uk:` resolution service.  While UUIDs wouldn't collide, it makes it easier to ensure that users are only pushing ids for the desired domain(s).
