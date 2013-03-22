@@ -26,10 +26,10 @@ Types should be comprised entirely of lower case letters [a-z]{2,}
 
 A unique identifier for the entity at this level.  
 
-Valid Characters are lower case letters, numerals 0-9, period (.), underscore (_), and tilde (~).
+Valid Characters are lower case letters, numerals 0-9, period (.), dash(-), underscore (_), and tilde (~).
 
 * Spaces should be converted to underscores or dropped.
-* Special/punctuation characters (other than .) should be converted to ~ or dropped.
+* Special/punctuation characters (other than period and dash) should be converted to ~ or dropped.
 * Leading zeros should always be dropped.
 
 
