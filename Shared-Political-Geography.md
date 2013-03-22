@@ -10,7 +10,7 @@ IDs are in the format `<prefix>:country-<country_code>[:<type>-<type_id>]+`
 
 ## prefix
 
-One proposed prefix is ocd:location (with the understanding that other id formats will use ocd:person, ocd:organization, etc.) 
+The proposed prefix is ocd:location (with the understanding that other id formats will use ocd:person, ocd:organization, etc.) 
 
 ## country_code
 
