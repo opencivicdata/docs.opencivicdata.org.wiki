@@ -20,7 +20,7 @@ One proposed prefix is ocd:location (with the understanding that other id format
 
 A type of boundary (e.g. `'country', 'state', 'town', 'city', 'cd', 'sldl', 'sldu'`)   As work progresses a list of possible types will be curated, but type is mostly open-ended.
 
-Types should be comprised entirely of lower case letters [a-z]*
+Types should be comprised entirely of lower case letters [a-z]{2,}
 
 ## type_id
 
