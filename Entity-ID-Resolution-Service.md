@@ -76,3 +76,5 @@ There are two types of merges:
   * We've found it is quite helpful to have an idea of what we're looking at when we get a table of IDs, and the unique string appended to the beginning will (at the cost of a few bytes) help provide context when these ids are found in the wild.
 * *Why prefix a UUID with `:us:` as well?*
   * It is possible that multiple resolution services might exist and this gives room for a resolution service to initially be scoped to the US.  It is possible another group might be better suited to take on the burden of maintaining a `:uk:` resolution service.  While UUIDs wouldn't collide, it makes it easier to ensure that users are only pushing ids for the desired domain(s).
+* *Why not include more of a prefix?*
+  * The most common proposal we anticipate is adding state as well, or more of their geography in general- it would be confusing if a user originates in one state and moves to another but their canonical id contains the old state.  We've seen this in other id schemes and feel it is undesirable.
