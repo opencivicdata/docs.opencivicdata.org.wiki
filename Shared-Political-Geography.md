@@ -14,7 +14,7 @@ One proposed prefix is ocd:location (with the understanding that other id format
 
 ## country_code
 
-[ISO-3166-1 code](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) for country
+[ISO-3166-1 alpha-2 code](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) for country
 
 ## type
 
