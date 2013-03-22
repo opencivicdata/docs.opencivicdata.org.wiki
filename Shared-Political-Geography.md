@@ -38,7 +38,7 @@ Valid Characters are lower case letters, numerals 0-9, period (.), underscore (_
 # Assignment
 
 * Whenever possible, all geographic ids of a given type should be defined at a same time, for example all state geographies should be defined up front.  Similarly, all cities within North Carolina should be defined at once to avoid accidentally choosing a conflicting name.
-* If an existing set of canonical ids exist (such as postal code for US states) it should be used.  Numeric ids (such as county FIPS codes) should not be used if textual names are clear and unambiguous, but may be appended to help resolve ambiguities.
+* If an set of commonly accepted identifiers for a type already exists (such as postal code for US states) it should be used.  Numeric ids (such as county FIPS codes) should not be used if textual names are clear and unambiguous, but may be appended to help resolve ambiguities.
 * Every attempt should be made not to grow the set of types unnecessarily.  A list of existing types should be published and new ids not using one of the defined types should be appropriately justified.
 
 
