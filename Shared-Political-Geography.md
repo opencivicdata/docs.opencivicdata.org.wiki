@@ -13,9 +13,9 @@ IDs are in the format `<prefix>:country-<country_code>[:<type>-<type_id>]+`
 * **type** - type of boundary (e.g. `'country', 'state', 'town', 'city', 'cd', 'sldl', 'sldu'`)   As work progresses a list of possible types will be curated, but type is mostly open-ended.
   * Types should be comprised entirely of lower case letters [a-z]{2,}
 * **type_id** - A unique identifier for the entity at this level.  
-  * Valid Characters are lower case letters, numerals 0-9, period (.), dash(-), underscore (_), and tilde (~).
-  * Spaces should be converted to underscores or dropped.
-  * Special/punctuation characters (other than period and dash) should be converted to ~ or dropped.
+  * Valid Characters are UTF-8 letters normalized to lower case, numerals 0-9, period (.), dash(-), underscore (_), and tilde (~).
+  * Spaces should be converted to underscores.
+  * Special/punctuation characters (other than period and dash) should be converted to ~.
   * Leading zeros should always be dropped.
 
 
