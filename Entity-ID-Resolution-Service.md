@@ -19,7 +19,7 @@
 
 * Upon creation of a new entity a provider will create a new id in the form `<prefix>:<country>:<uuid4>`.
   * **prefix** - The proposed prefix is `ocd:person` for people, other prefixes can be created as needed.
-  * **country** - ISO 2-letter country code (e.g. `us` for the United States)
+  * **country** - ISO 2-letter country code (e.g. `us` for the United States) - entities without ISO codes may be allocated user-assigned codes as they come up.
   * **uuid4** - A randomly generated UUID4.
 * On a regular basis (_provider determined, but 24 hours is a good recommendation_) providers will sync with the central id service by posting a payload for each entity consisting of the provider's known ids and any additional data the provider wishes to provide.  (A loose schema will be provided, but additional fields will be accepted.)
 * The central service will respond with one of the following:
