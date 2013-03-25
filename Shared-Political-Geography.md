@@ -6,9 +6,9 @@
 
 # ID Format
 
-IDs are in the format `<prefix>:country-<country_code>[:<type>-<type_id>]+`
+IDs are in the format `<prefix>/country:<country_code>[/<type>:<type_id>]+`
 
-* **prefix** - the proposed prefix is ocd:location (with the understanding that other id formats will use ocd:person, ocd:organization, etc.) 
+* **prefix** - the proposed prefix is ocd-location (with the understanding that other id formats will use ocd-person, ocd-organization, etc.) 
 * **country_code** - [ISO-3166-1 alpha-2 code](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) for country
 * **type** - type of boundary (e.g. `'country', 'state', 'town', 'city', 'cd', 'sldl', 'sldu'`)  
   * As work progresses a list of possible types will be curated, but type is mostly open-ended.
@@ -34,24 +34,24 @@ IDs are in the format `<prefix>:country-<country_code>[:<type>-<type_id>]+`
 # Examples
 
 * United States
-  * ocd:location:country-us
+  * ocd-location/country:us
 * North Carolina
-  * ocd:location:country-us:state-nc
+  * ocd-location/country:us/state:nc
 * North Carolina 2nd Congressional District
-  * ocd:location:country-us:state-nc:cd-2
+  * ocd-location/country:us/state:nc/cd:2
 * North Carolina State Lower Legislative District 1 
-  * ocd:location:country-us:state-nc:sldl-1
+  * ocd-location/country:us/state:nc/sldl:1
 * Wake County, North Carolina
-  * ocd:location:country-us:state-nc:county-wake
+  * ocd-location/country:us/state:nc/county:wake
 * Cary, North Carolina  (note that despite being within Wake County this is not indicated due to not being an identifying feature)
-  * ocd:location:country-us:state-nc:town-cary
+  * ocd-location/country:us/state:nc/town:cary
 * Kildare Farms Homeowners Association, Cary, North Carolina 
-  * ocd:location:country-us:state-nc:town-cary:hoa-kildarefarms
+  * ocd-location/country:us/state-nc/town-cary/hoa-kildarefarms
 * Washington DC, Ward 8
-  * ocd:location:country-us:district-dc:ward-8 
+  * ocd-location/country:us/district:dc/ward:8 
 * Washington DC, ANC 4A
-  * ocd:location:country-us:district-dc:anc-4a
+  * ocd-location/country:us/district:dc/anc:4a
 * Washington DC, ANC 4A, section 08  _note: this is a strict subset of the ANC for purposes of representation_
-  * ocd:location:country-us:district-dc:anc-4a:section-8
+  * ocd-location/country:us/district:dc/anc:4a/section:8
 * New York City, City Council District 36 (happens to be in Brooklyn- but not significant to include in id)
-  * ocd:location:country-us:state-ny:city-nyc:councildistrict-36
+  * ocd-location/country:us/state:ny/city:nyc/councildistrict:36
