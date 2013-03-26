@@ -6,11 +6,11 @@
 
 # Definitions
 
-* ** Division ** - a political geography such as state, county, or congressional district.  May have multiple `Boundaries` over their lifetime.  The IDs described in this document uniquely identify divisons.  Three (possibly more) types of divisions have been discussed, but all can be treated the same for the purpose of this document:
+* **Division** - a political geography such as state, county, or congressional district.  May have multiple `Boundaries` over their lifetime.  The IDs described in this document uniquely identify divisons.  Three (possibly more) types of divisions have been discussed, but all can be treated the same for the purpose of this document:
    * Governmental Jurisdiction - A division that a government has jurisdiction over. (e.g. North Carolina)
    * Political District - A division that elects a representative to an appropriate Governmental Jurisdiction (e.g. North Carolina Congressional District 4)
    * Service Zone - an area for which a government provides a service, such as a police or fire district.  (e.g. Washington DC Police District 105) 
-* ** Boundary ** - an actual boundary, defined by a shapefile or sequence of address ranges.  (e.g. NC Congressional District 10 for the 113th Congress)  This document does not attempt to assign unique IDs to boundaries.
+* **Boundary** - an actual boundary, defined by a shapefile or sequence of address ranges.  (e.g. NC Congressional District 10 for the 113th Congress)  This document does not attempt to assign unique IDs to boundaries.
 
 # ID Format
 
@@ -63,4 +63,5 @@ IDs are in the format `<prefix>/country:<country_code>[/<type>:<type_id>]+`
   * ocd-location/country:us/district:dc/anc:4a/section:8
 * New York City, City Council District 36 (happens to be in Brooklyn- but not significant to include in id)
   * ocd-location/country:us/state:ny/city:nyc/councildistrict:36
-* Canadian Electoral
+* Canadian Federal Electoral District 13004 aka [Fundy Royal](http://en.wikipedia.org/wiki/Fundy_Royal) (known as Royal from 1914-1966, Fundy-Royal from 1966-2003, and Fundy from 2003-2004- hence the use of a numeric identifier assigned by the government)
+  * ocd-location/country:ca/fed:13004
