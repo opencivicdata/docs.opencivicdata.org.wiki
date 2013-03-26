@@ -26,7 +26,7 @@ IDs are in the format `<prefix>/country:<country_code>[/<type>:<type_id>]+`
       * These characters match the unreserved characters in a URI [RFC 3986 section 2.3](http://www.rfc-editor.org/rfc/rfc3986.txt)
   * Spaces should be converted to underscores.
   * Special/punctuation characters (other than period and dash) should be converted to ~.
-  * Leading zeros should always be dropped.
+  * Leading zeros should be dropped unless doing so changes the meaning of the identifier.
 
 
 ***
