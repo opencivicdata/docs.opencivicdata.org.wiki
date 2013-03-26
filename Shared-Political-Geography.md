@@ -23,6 +23,7 @@ IDs are in the format `<prefix>/country:<country_code>[/<type>:<type_id>]+`
   * Types should be comprised entirely of lower case letters.
 * **type_id** - A unique identifier for the entity at this level.  
   * Valid Characters are UTF-8 letters normalized to lower case, numerals 0-9, period (.), dash(-), underscore (_), and tilde (~).
+      * These characters match the unreserved characters in a URI [RFC 3986 section 2.3](http://www.rfc-editor.org/rfc/rfc3986.txt)
   * Spaces should be converted to underscores.
   * Special/punctuation characters (other than period and dash) should be converted to ~.
   * Leading zeros should always be dropped.
