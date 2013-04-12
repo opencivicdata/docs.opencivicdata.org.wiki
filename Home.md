@@ -3,7 +3,9 @@
 ## Subprojects
 * [[Entity ID Resolution Service]]
 * [[Shared Political Geography]]
-* [[Manual Data Collection Tool]]
+  * [locust](http://github.com/opencivicdata/locust/) geography API service
+* [[anthropod]] - manual data collection tool
+
 
 ## Data Collection
 * [[City Research]]
